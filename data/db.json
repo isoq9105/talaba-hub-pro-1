@@ -1,0 +1,74 @@
+{
+  "users": [
+    {
+      "id": "admin_user",
+      "name": "Admin",
+      "email": "admin@gmail.com",
+      "password": "$2a$10$QAHllEfWTIbSFCrTbhCb..0R/x/qeNr1yFZPKEUQa8FF0JanfYypO",
+      "role": "admin",
+      "createdAt": "2026-05-03T18:50:12.581Z"
+    },
+    {
+      "id": "rSj0_vsDlCdgZ2llqN77D",
+      "name": "isoqjon",
+      "email": "isoqjonjumamurodov1@gmail.com",
+      "password": "$2a$10$DJtvKLBdITcfOachqB0P3.G9PPOaPVg2zyUYW20c59BICeq6u3NWG",
+      "role": "user",
+      "createdAt": "2026-05-03T18:51:19.878Z"
+    }
+  ],
+  "notes": [
+    {
+      "id": "note_1",
+      "userId": "admin_user",
+      "title": "Web dasturlash rejasi",
+      "content": "Frontend, backend, database va deploy qismlarini ketma-ket o‘rganish.",
+      "category": "Study",
+      "tag": "backend",
+      "pinned": true,
+      "archived": false,
+      "createdAt": "2026-05-03T18:50:12.583Z",
+      "updatedAt": "2026-05-03T18:50:12.583Z"
+    },
+    {
+      "id": "l-xLJWtxGk1i5Ll5TOwiD",
+      "userId": "rSj0_vsDlCdgZ2llqN77D",
+      "title": "JavaScript darsi",
+      "content": "Bugun DOM va API o‘rganildi",
+      "category": "Study",
+      "tag": "backend",
+      "pinned": false,
+      "archived": true,
+      "createdAt": "2026-05-03T18:53:41.671Z",
+      "updatedAt": "2026-05-03T18:54:03.216Z"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task_1",
+      "userId": "admin_user",
+      "title": "Loyihani himoyaga tayyorlash",
+      "priority": "High",
+      "status": "todo",
+      "dueDate": "2026-06-01",
+      "createdAt": "2026-05-03T18:50:12.583Z",
+      "updatedAt": "2026-05-03T18:50:12.583Z"
+    }
+  ],
+  "events": [
+    {
+      "id": "event_1",
+      "userId": "admin_user",
+      "title": "JavaScript seminar",
+      "description": "Talabalar uchun amaliy seminar.",
+      "category": "IT",
+      "date": "2026-06-05",
+      "time": "10:00",
+      "location": "BuxDU IT fakulteti",
+      "seats": 40,
+      "booked": 15,
+      "createdAt": "2026-05-03T18:50:12.583Z",
+      "updatedAt": "2026-05-03T18:54:33.903Z"
+    }
+  ]
+}
